@@ -8,7 +8,7 @@ I am currently interested in the following roles:
 
 
 
-My Goal is to have the following by the time I land my first software development position:
+My Goal is to have the following achieved by June 2027:
 - Intermediate/Advanced skill/knowledge in C++.
 - Intermediate skill/knowledge of two more languages (most likely python and solidity).
 - Understanding of the following concepts: Data structures/Algorithms, Memory, Computer Architecture, Concurrency, and any other topics I discover as essential as a SWE.
